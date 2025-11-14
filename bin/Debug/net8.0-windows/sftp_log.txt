@@ -1,0 +1,341 @@
+[03/25/2025 11:42:54 am] Application started.
+[03/25/2025 11:44:01 am] Download started...
+[03/25/2025 11:44:01 am] Next run scheduled at: 03/25/2025 11:40:10 am
+[03/25/2025 11:45:06 am] Application started.
+[03/25/2025 11:45:30 am] Application started.
+[03/25/2025 11:45:56 am] Download started...
+[03/25/2025 11:45:56 am] Next run scheduled at: 03/25/2025 11:50:10 am
+[03/25/2025 11:50:40 am] Attempt 1 failed: Socket read operation has timed out after 30000 milliseconds.
+[03/25/2025 11:50:40 am] Retrying in 1 minute(s)...
+[03/25/2025 11:52:10 am] Attempt 2 failed: Socket read operation has timed out after 30000 milliseconds.
+[03/25/2025 11:52:10 am] Retrying in 1 minute(s)...
+[03/25/2025 11:52:40 am] Application started.
+[03/25/2025 11:52:58 am] Download started...
+[03/25/2025 11:52:58 am] Next run scheduled at: 03/25/2025 11:55:10 am
+[03/25/2025 11:56:10 am] Attempt 1 failed: Socket read operation has timed out after 60000 milliseconds.
+[03/25/2025 11:56:10 am] Retrying in 1 minute(s)...
+[03/25/2025 11:58:10 am] Attempt 2 failed: Socket read operation has timed out after 60000 milliseconds.
+[03/25/2025 11:58:10 am] Retrying in 1 minute(s)...
+[03/25/2025 12:00:10 pm] Attempt 3 failed: Socket read operation has timed out after 60000 milliseconds.
+[03/25/2025 12:00:10 pm] Maximum retry attempts reached. Skipping this cycle.
+[03/25/2025 12:00:10 pm] Next run scheduled at: 03/25/2025 12:05:10 pm
+[03/25/2025 12:06:10 pm] Attempt 1 failed: Socket read operation has timed out after 60000 milliseconds.
+[03/25/2025 12:06:10 pm] Retrying in 1 minute(s)...
+[03/25/2025 12:13:42 pm] Application started.
+[03/25/2025 12:14:08 pm] Download started...
+[03/25/2025 12:14:08 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:09 pm] Next run scheduled at: 03/25/2025 12:10:10 pm
+[03/25/2025 12:14:10 pm] Next run scheduled at: 03/25/2025 12:15:10 pm
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:11 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ✅ Connected to FTP server.
+[03/25/2025 12:14:12 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:12 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:13 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:13 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:13 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:13 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:13 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:13 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:13 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:14 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:15 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:16 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:17 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:18 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:19 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:19 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:19 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:19 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:19 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251214.csv
+[03/25/2025 12:14:51 pm] Application started.
+[03/25/2025 12:16:41 pm] Application started.
+[03/25/2025 12:17:17 pm] Download started...
+[03/25/2025 12:17:17 pm] Next run scheduled at: 03/25/2025 12:20:10 pm
+[03/25/2025 12:20:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:20:11 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251220.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_OPRSVSUMM_RTD_202503251220.csv
+[03/25/2025 12:20:11 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_OPRSVSUMM_DAP_202503251220.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_OPRSVSUMM_DAP_202503251220.csv
+[03/25/2025 12:20:11 pm] 🔌 FTP session closed.
+[03/25/2025 12:20:11 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:26:18 pm] Application started.
+[03/25/2025 12:27:04 pm] Download started...
+[03/25/2025 12:27:04 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:04 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:05 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:05 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:05 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:05 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:05 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:06 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:06 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:06 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:06 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:07 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:07 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:07 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:07 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:07 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:07 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:07 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:07 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:07 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:07 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:07 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:08 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:08 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:08 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:08 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:08 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:08 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:08 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:09 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:09 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:09 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:09 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:09 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:09 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:09 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:09 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:09 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:09 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:09 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:09 pm] Next run scheduled at: 03/25/2025 12:25:10 pm
+[03/25/2025 12:27:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:27:10 pm] ❌ Failed to download /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv: Cannot download non-existant file: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251227.csv
+[03/25/2025 12:27:10 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251227.csv
+[03/25/2025 12:27:10 pm] 🔌 FTP session closed.
+[03/25/2025 12:27:10 pm] Next run scheduled at: 03/25/2025 12:30:10 pm
+[03/25/2025 12:30:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:30:10 pm] 📂 Downloaded: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251230.csv → C:\Developments\tools\RTD\MPI_REGSUMM_RTD_202503251230.csv
+[03/25/2025 12:30:10 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251230.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251230.csv
+[03/25/2025 12:30:10 pm] 🔌 FTP session closed.
+[03/25/2025 12:30:10 pm] Next run scheduled at: 03/25/2025 12:35:10 pm
+[03/25/2025 12:35:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:35:10 pm] 📂 Downloaded: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251235.csv → C:\Developments\tools\RTD\MPI_REGSUMM_RTD_202503251235.csv
+[03/25/2025 12:35:11 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251235.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251235.csv
+[03/25/2025 12:35:11 pm] 🔌 FTP session closed.
+[03/25/2025 12:35:11 pm] Next run scheduled at: 03/25/2025 12:40:10 pm
+[03/25/2025 12:40:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:40:10 pm] 📂 Downloaded: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251240.csv → C:\Developments\tools\RTD\MPI_REGSUMM_RTD_202503251240.csv
+[03/25/2025 12:40:10 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251240.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251240.csv
+[03/25/2025 12:40:10 pm] 🔌 FTP session closed.
+[03/25/2025 12:40:10 pm] Next run scheduled at: 03/25/2025 12:45:10 pm
+[03/25/2025 12:45:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:45:10 pm] 📂 Downloaded: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251245.csv → C:\Developments\tools\RTD\MPI_REGSUMM_RTD_202503251245.csv
+[03/25/2025 12:45:10 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251245.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251245.csv
+[03/25/2025 12:45:10 pm] 🔌 FTP session closed.
+[03/25/2025 12:45:10 pm] Next run scheduled at: 03/25/2025 12:50:10 pm
+[03/25/2025 12:50:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:50:11 pm] 📂 Downloaded: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251250.csv → C:\Developments\tools\RTD\MPI_REGSUMM_RTD_202503251250.csv
+[03/25/2025 12:50:11 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251250.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251250.csv
+[03/25/2025 12:50:11 pm] 🔌 FTP session closed.
+[03/25/2025 12:50:11 pm] Next run scheduled at: 03/25/2025 12:55:10 pm
+[03/25/2025 12:55:10 pm] ✅ Connected to FTP server.
+[03/25/2025 12:55:11 pm] 📂 Downloaded: /REGSUMM/RTD/20250325/MPI_REGSUMM_RTD_202503251255.csv → C:\Developments\tools\RTD\MPI_REGSUMM_RTD_202503251255.csv
+[03/25/2025 12:55:11 pm] ❌ Failed to download /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251255.csv: Cannot download non-existant file: /REGSUMM/DAP/20250325/MPI_REGSUMM_DAP_202503251255.csv
+[03/25/2025 12:55:11 pm] 🔌 FTP session closed.
+[03/25/2025 12:55:11 pm] Next run scheduled at: 03/25/2025 1:00:10 pm

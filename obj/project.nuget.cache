@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "fgWoIocB79A=",
+  "success": true,
+  "projectFilePath": "C:\\Developments\\tools\\sftp-downloader\\sftp-downloader.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nsoriano\\.nuget\\packages\\bouncycastle.cryptography\\2.4.0\\bouncycastle.cryptography.2.4.0.nupkg.sha512",
+    "C:\\Users\\nsoriano\\.nuget\\packages\\fluentftp\\52.1.0\\fluentftp.52.1.0.nupkg.sha512",
+    "C:\\Users\\nsoriano\\.nuget\\packages\\ssh.net\\2024.2.0\\ssh.net.2024.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

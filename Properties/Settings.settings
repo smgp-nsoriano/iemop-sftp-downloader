@@ -1,0 +1,36 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="sftp_downloader.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Host" Type="System.String" Scope="User">
+      <Value Profile="(Default)">120.28.19.206</Value>
+    </Setting>
+    <Setting Name="Username" Type="System.String" Scope="User">
+      <Value Profile="(Default)">SMCCPC_01</Value>
+    </Setting>
+    <Setting Name="Password" Type="System.String" Scope="User">
+      <Value Profile="(Default)">DHcPS@g6EM</Value>
+    </Setting>
+    <Setting Name="DemandRTD" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Downloads</Value>
+    </Setting>
+    <Setting Name="GenRTD" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\ActualLoad</Value>
+    </Setting>
+    <Setting Name="OpresRTD" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Downloads</Value>
+    </Setting>
+    <Setting Name="DemandDAP" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Downloads</Value>
+    </Setting>
+    <Setting Name="GenDAP" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\ActualLoad</Value>
+    </Setting>
+    <Setting Name="OpresHAP" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Downloads</Value>
+    </Setting>
+    <Setting Name="OpresDAP" Type="System.String" Scope="User">
+      <Value Profile="(Default)">C:\Downloads</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

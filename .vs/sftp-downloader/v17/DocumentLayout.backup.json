@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Developments\\tools\\sftp-downloader\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|c:\\developments\\tools\\sftp-downloader\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|C:\\Developments\\tools\\sftp-downloader\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|C:\\Developments\\tools\\sftp-downloader\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|c:\\developments\\tools\\sftp-downloader\\sftp-downloader.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DE8198BD-1075-4EF7-9496-249EAD713D5C}|sftp-downloader.csproj|solutionrelative:sftp-downloader.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "C:\\Developments\\tools\\sftp-downloader\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "C:\\Developments\\tools\\sftp-downloader\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-09-17T06:14:14.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "sftp-downloader",
+              "DocumentMoniker": "C:\\Developments\\tools\\sftp-downloader\\sftp-downloader.csproj",
+              "RelativeDocumentMoniker": "sftp-downloader.csproj",
+              "ToolTip": "C:\\Developments\\tools\\sftp-downloader\\sftp-downloader.csproj",
+              "RelativeToolTip": "sftp-downloader.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-17T06:13:46.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Developments\\tools\\sftp-downloader\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Developments\\tools\\sftp-downloader\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAgwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T02:47:27.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Developments\\tools\\sftp-downloader\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Developments\\tools\\sftp-downloader\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T02:06:18.074Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
